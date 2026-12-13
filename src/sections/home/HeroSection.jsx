@@ -11,7 +11,7 @@ export const HeroSection = () => {
             <h1 className="text-white font-bold">LIORA HR SOLUTIONS</h1>
 
             <p className="mt-6 text-base leading-7 text-white/90 sm:text-lg sm:leading-8">
-              At LIORA HR SOLUTIONS, we connect talented professionals with meaningful career opportunities while helping organizations find the right people to grow. From recruitment and manpower solutions to payroll management and HR consulting, we make workforce management simpler and more effective.
+              At LIORA HR SOLUTIONS, we help organizations build stronger workplaces through effective HR solutions. From finding the right talent and developing clear HR policies to managing payroll, ensuring statutory compliance, and providing practical HR consulting, we simplify workforce management and help businesses create a productive, compliant, and well-organized work environment.
             </p>
 
             {/* Call to Action */}

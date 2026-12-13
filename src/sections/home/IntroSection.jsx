@@ -7,10 +7,7 @@ export const IntroSection = () => {
         <img src="/images/intro.png" className="w-15 mx-auto" />
         <span className="block text-xl text-center mx-auto mt-8 font-bold">CONNECTING TALENT. CREATING POSSIBILITIES.</span>
         <p className="text-2xl align-middle text-center mt-4 ">
-          We partner with forward-thinking organisations to source the right
-          talent, simplify payroll, navigate statutory requirements, and refine
-          HR processes, ensuring every people decision supports long-term growth
-          and a stronger workforce strategy.
+          We partner with forward-thinking organisations to source the right talent, simplify payroll, navigate statutory requirements, and refine HR processes, ensuring every people decision supports long-term growth and a stronger workforce strategy.
         </p>
       </div>
     </div>

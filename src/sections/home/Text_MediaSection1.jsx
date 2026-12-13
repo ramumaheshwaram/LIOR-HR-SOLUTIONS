@@ -7,7 +7,7 @@ export const Text_MediaSection1 = () => {
         <div className="my-auto lg:w-1/2 relative ">
           <span class="block watermark font-dm-sans max-sm:hidden -top-12 text-8xl">About Us</span>
           <p className="text-xl text-black mb-3 font-bold relative z-5">MORE ABOUT LIORA</p>
-          <h2 className="text-secondary relative z-10">People Solutions That Move Businesses Forward</h2>
+          <h2 className="text-secondary relative z-10">Building Better Workplaces Through Smarter HR Solutions</h2>
           <p className="mt-4 text-lg ">
             Every successful organization starts with the right people. At LIORA HR SOLUTIONS, we help businesses build capable teams and support professionals in finding opportunities that match their skills and ambitions.
 

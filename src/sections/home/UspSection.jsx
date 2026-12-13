@@ -21,10 +21,10 @@ export const UspSection = () => {
               />
             </div>
             <h3 className="text-2xl font-bold text-black mr-15">
-              Finding the Right Fit
+              Understanding Business Needs
             </h3>
             <p className="mt-2 text-black text-lg mr-15">
-              Matching skilled candidates with the right workforce opportunities.            </p>
+              Understanding business needs and workforce goals effectively.           </p>
           </div>
           <div className="relative  rounded-3xl rounded-tr-[150px] bg-primary p-6 shadow-2xl transition-transform duration-300 hover:-translate-y-1 usp-img">
             <div className="usp_icon absolute right-0 top-0.5 z-10">

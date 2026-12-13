@@ -8,7 +8,7 @@ export const PodsSection = () => {
         <div className="text-center  mb-12 relative">
           <span class="block watermark font-dm-sans max-sm:hidden -top-16 text-center left-0 w-full text-8xl ">Our Services</span>
           <h2 className="text-secondary mt-o relative z-4">
-            Our Services. Your Workforce Advantage.
+            Our Services. Your Business Growth.
           </h2>
           <p className=" mt-2 text-lg  relative z-4">
             rom finding the right talent to supporting essential HR operations, we deliver practical people solutions for professionals and growing businesses.
