@@ -23,17 +23,17 @@ export const Header = () => {
 
   return (
     <header
-      className={`w-full bg-primary sticky top-0 z-50 transition-shadow duration-300 ${scrolled ? "shadow-xl" : "shadow-none"
+      className={`w-full px-14 bg-primary sticky top-0 z-50 transition-shadow duration-300 ${scrolled ? "shadow-xl" : "shadow-none"
         }`}
     >
-      <div className="mx-auto flex h-25 w-full items-center justify-between px-4">
+      <div className="mx-auto flex h-25 w-full items-center justify-between">
         {/* Logo */}
-        <div className="shrink-0 max-md:w-50">
+        <div className="shrink-0 max-md:w-50 left-0 ">
           <NavLink to="/">
             <img
               src="/images/Liora-hr-solutions-logo.png"
               alt="Liora HR Solutions"
-              className="h-20 w-80 object-contain"
+              className="h-20 w-auto object-contain"
             />
           </NavLink>
         </div>
