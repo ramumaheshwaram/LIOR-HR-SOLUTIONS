@@ -6,7 +6,7 @@ export const HeroSection = () => {
     <>
       <div className="relative h-[90vh] w-full bg-[url('/images/hero1.jpg')] bg-cover bg-top bg-no-repeat max-md:h-[70vh] hero-img ">
         <div className="absolute inset-0 flex items-center justify-center bg-black/70 px-4">
-          <div className="mx-auto flex max-w-[1200px] flex-col items-center text-center">
+          <div className="mx-auto flex flex-col items-center text-center">
 
             <h1 className="text-white font-bold">CONNECT LIORA HR SOLUTIONS TODAY </h1>
 

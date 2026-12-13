@@ -81,7 +81,7 @@ export const ContactForm = () => {
     }
 
     try {
-      const response = await fetch('https://formsubmit.co/ajax/maheshwaramramu16@gmail.com', {
+      const response = await fetch('https://formsubmit.co/ajax/info@liorasolutions.in.com', {
         method: 'POST',
         body: data,
         headers: {

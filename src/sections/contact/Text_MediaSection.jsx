@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 export const Text_MediaSection = () => {
   return (
     <div className="w-full  bg-primary border-b  border-gray-300">
-      <div className="max-w-[1400px] flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad pt-2  ">
+      <div className=" flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad pt-2  ">
         <div className="my-auto lg:w-1/2 relative  ">
           <h2 className="text-secondary relative z-10">Talk Directly To Our Team
           </h2>

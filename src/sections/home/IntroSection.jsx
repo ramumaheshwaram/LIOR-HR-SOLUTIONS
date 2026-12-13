@@ -3,7 +3,7 @@ import React from "react";
 export const IntroSection = () => {
   return (
     <div className="w-full  bg-primary intro-img">
-      <div className="pt-16 max-w-[1400px] mx-auto pad">
+      <div className="pt-16  mx-auto pad">
         <img src="/images/intro.png" className="w-15 mx-auto" />
         <span className="block text-xl text-center mx-auto mt-8 font-bold">CONNECTING TALENT. CREATING POSSIBILITIES.</span>
         <p className="text-2xl align-middle text-center mt-4 ">

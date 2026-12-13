@@ -3,7 +3,7 @@ import React from "react";
 export const TestimonialSection = () => {
   return (
     <div className="w-full bg-primary">
-      <div className="pad max-w-[1400px] mx-auto ">
+      <div className="pad  mx-auto ">
         <div className="text-center  mb-8 relative">
           <span class="block watermark font-dm-sans max-sm:hidden -top-16 text-center left-0 w-full text-8xl ">Testimonial</span>
           <h2 className="text-secondary relative z-2">Client Success Stories & Results</h2>

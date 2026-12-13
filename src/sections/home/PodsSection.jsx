@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 export const PodsSection = () => {
   return (
     <div className="w-full bg-primary">
-      <div className="pad max-w-[1400px] mx-auto ">
+      <div className="pad  mx-auto ">
         <div className="text-center  mb-12 relative">
           <span class="block watermark font-dm-sans max-sm:hidden -top-16 text-center left-0 w-full text-8xl ">Our Services</span>
           <h2 className="text-secondary mt-o relative z-4">

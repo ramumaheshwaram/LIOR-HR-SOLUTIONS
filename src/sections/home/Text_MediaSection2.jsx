@@ -3,7 +3,7 @@ import React from "react";
 export const Text_MediaSection2 = () => {
   return (
     <div className="bg-secondary pad text-img">
-      <div className="max-w-[1400px] mx-auto flex mx-auto gap-5 lg:gap-20 md:gap-6 max-lg:flex-col">
+      <div className=" mx-auto flex mx-auto gap-5 lg:gap-20 md:gap-6 max-lg:flex-col">
         <div className="lg:w-1/2 relative">
           <img
             src="/images/successful-teamwork.jpg"

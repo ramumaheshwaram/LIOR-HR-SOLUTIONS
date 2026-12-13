@@ -3,7 +3,7 @@ import React from "react";
 export const Text_MediaSection3 = () => {
   return (
     <div className="w-full  bg-primary">
-      <div className="max-w-[1400px] flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad animate-fade-in-scale">
+      <div className=" flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad animate-fade-in-scale">
         <div className="my-auto lg:w-1/2 relative ">
           <h2 className="text-secondary relative z-10">Reliable HR Solutions for a Stronger Workplace.</h2>
           <p className="mt-4 text-lg ">

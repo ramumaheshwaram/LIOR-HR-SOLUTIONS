@@ -3,7 +3,7 @@ import React from "react";
 export const UspSection = () => {
   return (
     <div className="bg-secondary pad text-img w-full">
-      <div className="max-w-[1400px] mx-auto">
+      <div className=" mx-auto">
         <div className="text-center text-white mb-12">
           <span class="block watermark1 font-dm-sans max-sm:hidden top-6 text-center left-0 w-full text-8xl -z-3">Our Approach</span>
           <h2 className="text-white relative z-3">A People-First Approach to Every Partnership</h2>

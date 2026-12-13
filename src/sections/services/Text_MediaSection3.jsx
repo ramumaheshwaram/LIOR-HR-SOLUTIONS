@@ -3,7 +3,7 @@ import React from "react";
 export const Text_MediaSection3 = () => {
   return (
     <div className="w-full  bg-primary">
-      <div className="max-w-[1400px] flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad">
+      <div className=" flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad">
         <div className="my-auto lg:w-1/2 relative " id="payroll-management">
           <span class="block watermark font-dm-sans max-sm:hidden -top-12 text-5xl">Payroll Management</span>
           <h2 className="text-secondary relative z-10">Accurate Payroll. Greater Peace of Mind.</h2>

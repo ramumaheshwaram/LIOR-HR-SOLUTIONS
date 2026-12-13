@@ -3,7 +3,7 @@ import React from "react";
 export const Text_MediaSection1 = () => {
   return (
     <div className="w-full  bg-primary">
-      <div className="max-w-[1400px] flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad-bot">
+      <div className=" flex mx-auto gap-5 lg:gap-20 max-lg:flex-col-reverse md:gap-6 pad-bot">
         <div className="my-auto lg:w-1/2 relative ">
           <span class="block watermark font-dm-sans max-sm:hidden -top-12 text-8xl">About Us</span>
           <p className="text-xl text-black mb-3 font-bold relative z-5">MORE ABOUT LIORA</p>
