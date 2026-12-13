@@ -26,7 +26,7 @@ export const Header = () => {
       className={`w-full bg-primary sticky top-0 z-50 transition-shadow duration-300 ${scrolled ? "shadow-xl" : "shadow-none"
         }`}
     >
-      <div className="mx-auto flex h-25 w-full max-w-[1400px] items-center justify-between px-4">
+      <div className="mx-auto flex h-25 w-full items-center justify-between px-4">
         {/* Logo */}
         <div className="shrink-0 max-md:w-50">
           <NavLink to="/">
@@ -106,8 +106,8 @@ export const Header = () => {
             id="mobile-navigation"
             aria-label="Mobile navigation"
             className={`absolute left-0 right-0 top-20 z-50 w-full bg-primary border-t border-white/20 transition-all duration-500 ease-in lg:hidden ${isMenuOpen
-                ? "translate-y-0 opacity-100 visible"
-                : "-translate-y-full opacity-0 invisible pointer-events-none"
+              ? "translate-y-0 opacity-100 visible"
+              : "-translate-y-full opacity-0 invisible pointer-events-none"
               }`}
             aria-hidden={!isMenuOpen}
             inert={!isMenuOpen ? "" : undefined}
