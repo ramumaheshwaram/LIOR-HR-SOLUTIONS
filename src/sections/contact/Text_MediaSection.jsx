@@ -2,6 +2,7 @@ import React from "react";
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 import { ContactForm } from "../../components/Hooks/ContactForm";
 import { Link } from "react-router-dom";
+import { FaInstagram, FaLinkedin } from 'react-icons/fa';
 
 export const Text_MediaSection = () => {
   return (
@@ -43,6 +44,25 @@ export const Text_MediaSection = () => {
             >
               info@liorasolutions.in
             </Link>
+          </div>
+          <div style={{ display: "flex", gap: "16px", alignItems: "center" }} className="mt-4">
+            <a
+              href="https://www.instagram.com/liorahrsolutions?lqvp=MTN3YW01MXM2eGVpMw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <FaInstagram size={28} color="#E4405F" />
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/yourusername"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <FaLinkedin size={28} color="#0A66C2" />
+            </a>
           </div>
         </div>
         <div className="lg:w-1/2 relative py-10">

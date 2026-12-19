@@ -11,7 +11,7 @@ export const PodsSection = () => {
             Our Services. Your Business Growth.
           </h2>
           <p className=" mt-2 text-lg  relative z-4">
-            rom finding the right talent to supporting essential HR operations, we deliver practical people solutions for professionals and growing businesses.
+            From finding the right talent to supporting essential HR operations, we deliver practical people solutions for professionals and growing businesses.
           </p>
         </div>
         <div className="flex grid grid-cols-4 max-lg:grid-cols-1 gap-6">

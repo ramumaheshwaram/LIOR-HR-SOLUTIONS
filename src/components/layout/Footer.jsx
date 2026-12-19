@@ -1,5 +1,6 @@
 import React from "react";
 import { Link, NavLink } from "react-router-dom";
+import { FaInstagram, FaLinkedin } from "react-icons/fa6";
 
 export const Footer = () => {
   return (
@@ -20,8 +21,9 @@ export const Footer = () => {
           <div>
             <h3 className="mb-4 text-2xl font-bold text-secondary">Address</h3>
             <address className="not-italic leading-relaxed text-secondary text-lg">
-              <p>Hyderabad,Telangana</p>
-              <p>India</p>
+              <p>1-7-127 , south kamala nagar,</p>
+              <p>Ecil Hyderabad 500062</p>
+              <p>Telangana, India</p>
             </address>
           </div>
 
@@ -47,6 +49,25 @@ export const Footer = () => {
                   info@liorasolutions.in
                 </Link>
               </p>
+            </div>
+            <div style={{ display: "flex", gap: "16px", alignItems: "center" }} className="mt-4">
+              <a
+                href="https://www.instagram.com/liorahrsolutions?lqvp=MTN3YW01MXM2eGVpMw=="
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <FaInstagram size={28} color="#E4405F" />
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/yourusername"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <FaLinkedin size={28} color="#0A66C2" />
+              </a>
             </div>
           </div>
         </div>
