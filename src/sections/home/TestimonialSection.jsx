@@ -21,7 +21,7 @@ export const TestimonialSection = () => {
               <p className="text-white text-lg mt-4">
                 “Compliance deadlines no longer keep managers awake. With
                 structured reminders and clear guidance, our clients submit
-                returns on time and concentrate on creating engaging workplaces
+                returns on  and concentrate on creating engaging workplaces
                 instead today.”
               </p>
               <p className="text-white text-lg mt-4 font-bold">

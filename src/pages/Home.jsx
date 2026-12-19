@@ -5,7 +5,7 @@ import { Text_MediaSection1 } from "../sections/home/Text_MediaSection1";
 import { UspSection } from "../sections/home/UspSection";
 import { PodsSection } from "../sections/home/PodsSection";
 import { Text_MediaSection2 } from "../sections/home/Text_MediaSection2";
-import { TestimonialSection } from "../sections/home/TestimonialSection";
+import { ClientLogos } from "../sections/home/ClientSection";
 import { CtaSection } from "../sections/home/CtaSection";
 import { Footer } from "../components/layout/Footer";
 import { Helmet } from "react-helmet-async";
@@ -55,9 +55,8 @@ export const Home = () => {
         </AnimatedSection>
 
         <AnimatedSection>
-          <TestimonialSection />
+          <ClientLogos />
         </AnimatedSection>
-
         <AnimatedSection>
           <CtaSection />
         </AnimatedSection>
