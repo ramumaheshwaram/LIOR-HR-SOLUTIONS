@@ -20,6 +20,10 @@ export const ClientLogos = () => {
     }, {
       name: "Client 5",
       src: "/images/GR-Powers.jpeg"
+    },
+    {
+      name: "Client 6",
+      src: "/images/GROWTHERM-logo.png"
     }
   ]
   return (
