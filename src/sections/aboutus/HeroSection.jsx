@@ -18,14 +18,7 @@ export const HeroSection = () => {
             <div className="mt-8 flex flex-wrap gap-4 justify-center">
               <Link
                 to="/contact"
-                className=" inline-flex items-center justify-center rounded-md bg-primary px-7 py-3 text-lg font-semibold text-secondary transition-colors duration-300 hover:bg-secondary hover:text-white"
-              >
-                Explore Career Opportunities
-              </Link>
-
-              <Link
-                to="/about"
-                className="inline-flex items-center justify-center rounded-md border border-white px-7 py-3 text-lg font-semibold text-white transition-colors hover:bg-white hover:text-secondary"
+                className="inline-flex items-center justify-center rounded-md bg-primary px-7 py-3 text-lg font-semibold text-secondary transition-colors duration-300 hover:bg-secondary hover:text-white"
               >
                 Find the Right Candidates
               </Link>
