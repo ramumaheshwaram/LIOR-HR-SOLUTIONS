@@ -29,14 +29,21 @@ export const ClientLogos = () => {
   return (
     <div className="w-full bg-primary pad">
       <section className="marquee-section">
-        <span class="block watermark font-dm-sans max-sm:hidden top-26 text-center left-0 w-full text-8xl ">Our Clients</span>
+        <span class="block watermark font-dm-sans max-sm:hidden top-10 text-center left-0 w-full text-8xl ">Our Clients</span>
         <h2 className="text-secondary relative z-2 mb-10">Trusted by Leading Companies</h2>
         <div className="marquee-container">
           <div className="marquee-track">
-            {/* Render the logos twice for a seamless infinite loop */}
-            {[...clientLogos, ...clientLogos].map((logo, index) => (
-              <div className="logo-item" key={index}>
-                <img src={logo.src} alt={logo.name} className="logo-img" />
+            {[0, 1].map((group) => (
+              <div className="marquee-group" key={group}>
+                {clientLogos.map((logo, index) => (
+                  <div className="logo-item" key={index}>
+                    <img
+                      src={logo.src}
+                      alt={logo.name}
+                      className="logo-img"
+                    />
+                  </div>
+                ))}
               </div>
             ))}
           </div>

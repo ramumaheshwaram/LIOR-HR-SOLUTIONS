@@ -342,31 +342,17 @@
 
 .marquee-section {
   width: 100%;
-  padding: 60px 0;
-  background-color: #f9fafb;
   overflow: hidden;
   text-align: center;
 }
 
-.marquee-title {
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: #1f2937;
-  margin-bottom: 32px;
-}
-
-/* Container with soft fade edges on left and right */
 .marquee-container {
-  position: relative;
   width: 100%;
   overflow: hidden;
   display: flex;
+  position: relative;
+
   mask-image: linear-gradient(to right,
-      transparent,
-      black 10%,
-      black 90%,
-      transparent);
-  -webkit-mask-image: linear-gradient(to right,
       transparent,
       black 10%,
       black 90%,
@@ -376,11 +362,14 @@
 .marquee-track {
   display: flex;
   width: max-content;
+  flex-shrink: 0;
   animation: scroll-marquee 25s linear infinite;
 }
 
-.marquee-container:hover .marquee-track {
-  animation-play-state: paused;
+.marquee-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
 }
 
 .logo-item {
@@ -395,24 +384,22 @@
   height: 100px;
   width: auto;
   object-fit: contain;
-  filter: grayscale(0%);
   opacity: 0.7;
-  transition: transform 0.3s ease, filter 0.3s ease, opacity 0.3s ease;
-  cursor: pointer;
+  transition: transform 0.4s ease,
+    opacity 0.3s ease;
 }
 
 .logo-img:hover {
   transform: scale(1.25);
-  filter: grayscale(0%);
   opacity: 1;
 }
 
 @keyframes scroll-marquee {
-  0% {
+  from {
     transform: translateX(0);
   }
 
-  100% {
+  to {
     transform: translateX(-50%);
   }
 }

@@ -213,10 +213,12 @@
   }
 
   .pad {
-    padding: 7% 4%;
+    padding-block: clamp(1.875rem, 7.5vw, 6.25rem);
+    padding-inline: clamp(0.9375rem, 2.5vw, 2.5rem);
   }
 
   .pad-bot {
-    padding: 0% 4% 7% 4%;
+    padding-block: 0 clamp(1.875rem, 7.5vw, 6.25rem);
+    padding-inline: clamp(0.9375rem, 2.5vw, 2.5rem);
   }
 }

@@ -56,7 +56,7 @@ export const Text_MediaSection = () => {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/yourusername"
+              href="https://www.linkedin.com/in/liora-solutions-414869457?utm_source=share_via&utm_content=profile&utm_medium=member_android"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
