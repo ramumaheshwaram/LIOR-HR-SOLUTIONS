@@ -28,7 +28,7 @@ export const PodsSection = () => {
               </p>
               <Link
                 to="/services/#talent-acquisition"
-                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
+                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-400  hover:bg-secondary hover:text-white"
               >
                 <span>Explore Recruitment</span>
                 <span className="transition-transform duration-300 group-hover:translate-x-1.5">
@@ -49,7 +49,7 @@ export const PodsSection = () => {
                 Simplify payroll processing through organized coordination and reliable business-focused support.              </p>
               <Link
                 to="/services/#payroll-management"
-                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
+                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-400  hover:bg-secondary hover:text-white"
               >
 
                 <span>Explore Payroll</span>
@@ -72,7 +72,7 @@ export const PodsSection = () => {
               </p>
               <Link
                 to="/services/#statutory-compliance"
-                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
+                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-400  hover:bg-secondary hover:text-white"
               >
                 <span>Explore Support</span>
                 <span className="transition-transform duration-300 group-hover:translate-x-1.5">
@@ -94,7 +94,7 @@ export const PodsSection = () => {
               </p>
               <Link
                 to="/services/#hr-consulting"
-                className=" group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
+                className=" group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-400  hover:bg-secondary hover:text-white"
               >
 
                 <span>Explore HR Consulting</span>
