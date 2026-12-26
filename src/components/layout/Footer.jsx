@@ -41,21 +41,22 @@ export const Footer = () => {
                 </Link>
               </p>
               <p>
-                <span className="font-bold">Email:</span>{" "}
+                <span className="font-bold text-lg">Email:</span>{" "}
                 <Link
-                  to="mailto:guntrupoojarani@gmail.com"
+                  to="mailto:info@liorasolutions.in"
                   className="underline underline-offset-2 transition-opacity hover:text-secondary hover:no-underline"
                 >
                   info@liorasolutions.in
                 </Link>
               </p>
             </div>
-            <div style={{ display: "flex", gap: "16px", alignItems: "center" }} className="mt-4">
+            <div style={{ display: "flex", gap: "16px", alignItems: "center" }} className="mt-4 ">
               <a
                 href="https://www.instagram.com/liorahrsolutions?lqvp=MTN3YW01MXM2eGVpMw=="
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
+                className="hover:scale-105 hover:-translate-y-1 transition-transform duration-300"
               >
                 <FaInstagram size={28} color="#E4405F" />
               </a>
@@ -65,6 +66,7 @@ export const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
+                className="hover:scale-105 hover:-translate-y-1 transition-transform duration-300"
               >
                 <FaLinkedin size={28} color="#0A66C2" />
               </a>

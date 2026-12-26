@@ -28,9 +28,12 @@ export const PodsSection = () => {
               </p>
               <Link
                 to="/services/#talent-acquisition"
-                className=" inline-flex items-left justify-left rounded-md bg-primary px-7 py-3 text-lg font-semibold text-black transition-colors duration-300 hover:bg-white hover:text-black mt-auto"
+                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
               >
-                Explore Recruitment →
+                <span>Explore Recruitment</span>
+                <span className="transition-transform duration-300 group-hover:translate-x-1.5">
+                  →
+                </span>
               </Link>
             </div>
           </div>
@@ -46,9 +49,13 @@ export const PodsSection = () => {
                 Simplify payroll processing through organized coordination and reliable business-focused support.              </p>
               <Link
                 to="/services/#payroll-management"
-                className=" inline-flex items-left justify-left rounded-md bg-primary px-7 py-3 text-lg font-semibold text-black transition-colors duration-300 hover:bg-white hover:text-black mt-auto"
+                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
               >
-                Explore Payroll →
+
+                <span>Explore Payroll</span>
+                <span className="transition-transform duration-300 group-hover:translate-x-1.5">
+                  →
+                </span>
               </Link>
             </div>
           </div>
@@ -65,9 +72,12 @@ export const PodsSection = () => {
               </p>
               <Link
                 to="/services/#statutory-compliance"
-                className="inline-flex items-left justify-left rounded-md bg-primary px-7 py-3 text-lg font-semibold text-black transition-colors duration-300 hover:bg-white hover:text-black mt-auto"
+                className="group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
               >
-                Explore Support →
+                <span>Explore Support</span>
+                <span className="transition-transform duration-300 group-hover:translate-x-1.5">
+                  →
+                </span>
               </Link>
             </div>
           </div>
@@ -84,9 +94,13 @@ export const PodsSection = () => {
               </p>
               <Link
                 to="/services/#hr-consulting"
-                className=" inline-flex items-left justify-left rounded-md bg-primary px-7 py-3 text-lg font-semibold text-black transition-colors duration-300 hover:bg-white hover:text-black  mt-auto "
+                className=" group mt-auto flex w-full items-center justify-between gap-4 rounded-md border border-white bg-primary px-7 py-3 text-lg font-semibold text-black transition-all duration-300 hover:-translate-y-1 hover:bg-secondary hover:text-white"
               >
-                Explore HR Consulting →
+
+                <span>Explore HR Consulting</span>
+                <span className="transition-transform duration-300 group-hover:translate-x-1.5">
+                  →
+                </span>
               </Link>
 
             </div>

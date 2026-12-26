@@ -19,7 +19,13 @@ export const Text_MediaSection = () => {
           </h3>
           <div className="flex items-center gap-3">
             <FaMapMarkerAlt className="text-black text-xl shrink-0" />
-            <span className="text-lg">Hyderabad, Telangana, India</span>
+            <span className="text-lg">
+              1-7-127 , south kamala nagar,
+              <p>
+                Ecil Hyderabad 500062
+              </p>
+              Telangana, India
+            </span>
           </div>
           <h3 className="text-black  font-bold mt-5 mb-5">
             Phone
@@ -51,6 +57,7 @@ export const Text_MediaSection = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
+              className="hover:scale-105 hover:-translate-y-1 transition-transform duration-300"
             >
               <FaInstagram size={28} color="#E4405F" />
             </a>
@@ -60,6 +67,7 @@ export const Text_MediaSection = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
+              className="hover:scale-105 hover:-translate-y-1 transition-transform duration-300"
             >
               <FaLinkedin size={28} color="#0A66C2" />
             </a>

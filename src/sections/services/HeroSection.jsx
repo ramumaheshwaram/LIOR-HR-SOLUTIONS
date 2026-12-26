@@ -15,7 +15,7 @@ export const HeroSection = () => {
             </p>
 
             {/* Call to Action */}
-            <div className="mt-8 flex flex-wrap gap-4 justify-center">
+            <div className="mt-8 flex flex-wrap gap-4 justify-center border border-white rounded-md">
 
               <Link
                 to="/contact"
