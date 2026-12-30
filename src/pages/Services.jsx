@@ -41,7 +41,7 @@ export const Services = () => {
 
         <link
           rel="canonical"
-          href="https://yourdomain.com/services"
+          href="https://liorasolutions.in/services"
         />
       </Helmet>
       <main>

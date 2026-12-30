@@ -25,7 +25,7 @@ export const AboutUs = () => {
 
         <link
           rel="canonical"
-          href="https://yourdomain.com/about-us"
+          href="https://liorasolutions.in/about-us"
         />
       </Helmet>
       <main>

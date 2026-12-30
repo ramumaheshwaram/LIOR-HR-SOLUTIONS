@@ -19,7 +19,7 @@ export const Contact = () => {
 
         <link
           rel="canonical"
-          href="https://yourdomain.com/contact"
+          href="https://liorasolutions.in/contact"
         />
       </Helmet>
       <main>

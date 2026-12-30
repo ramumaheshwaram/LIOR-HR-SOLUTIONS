@@ -22,7 +22,7 @@ export const Home = () => {
         />
         <link
           rel="canonical"
-          href="https://liora-hr-solutions.com/"
+          href="https://liorasolutions.in/"
         />
       </Helmet>
 
